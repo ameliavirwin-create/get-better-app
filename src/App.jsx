@@ -320,13 +320,6 @@ function ResourcesTab({ setTab }) {
                 <span style={{ flex: 1, fontSize: 14, fontWeight: 600, color: "#111" }}>{r.title}</span>
               )}
 
-              <div style={{ display: "flex", gap: 4 }} onClick={(e) => e.stopPropagation()}>
-                <button onClick={() => setEditing(editing === r.id ? null : r.id)} style={btn("neutral")}>
-                  {editing === r.id ? "Done" : "Edit"}
-                </button>
-                <button onClick={() => del(r.id)} style={btn("neutral")}>Delete</button>
-              </div>
-
               <span style={{ fontSize: 12, color: "#aaa" }}>{expanded === r.id ? "▲" : "▼"}</span>
             </div>
 
